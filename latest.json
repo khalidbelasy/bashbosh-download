@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "0.3.11",
-  "file": "bashbosh-0.3.11.bbup",
-  "size": 3004443,
-  "sha256": "77206e03f5f47734dfc2bc7882ca8c588baaf218ea44576fa047749fb047461d",
+  "version": "0.3.12",
+  "file": "bashbosh-0.3.12.bbup",
+  "size": 3024302,
+  "sha256": "d6b63db09d94c171fb2c4ebb30a99b125f3221968debb47069b1179935f76847",
   "shell": "45.5.0",
-  "notes": "Weekly points and THE BASHBOSH of the week with a countdown. Groups with text and voice chat. Buzz with no limit for chosen players.",
+  "notes": "Medal of Honor: choose map, mode, weapons and teams before the game; add map packs. Cmd+Option+W switches full screen and window in a game. Connect your phone with a QR code (Settings, Phone): Buzz and messages on your phone. The admin sees each member's version and can ask them to update.",
   "date": "2026-11-30",
-  "sig": "CAVUIEyXETlxkCD7tpHzsP79/nJnj/CHNEwCSMFbpa/lF0qTURfEZUxHLMy1pdFfxvTUWUpefreKnPsnY1vYBQ=="
+  "sig": "sXJ4Rdkk/0s2EuzCm1WbPT8KV62HWXxrMTH6XGyD0rfyM6AkolsCt6CKZrCwOZxxjOaeoIV8/0iCs05WEa9vAQ=="
 }
