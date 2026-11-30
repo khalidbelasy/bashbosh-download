@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "0.3.10",
-  "file": "bashbosh-0.3.10.bbup",
-  "size": 2991820,
-  "sha256": "807e6eb22c5e258366ade6852e92fd071a14f1c0eeb20950434782076197380c",
+  "version": "0.3.11",
+  "file": "bashbosh-0.3.11.bbup",
+  "size": 3004443,
+  "sha256": "77206e03f5f47734dfc2bc7882ca8c588baaf218ea44576fa047749fb047461d",
   "shell": "45.5.0",
-  "notes": "New sounds: a new message sound and two Buzz sounds. Updates now come from GitHub. A new BashBosh install updates itself to the newest version the first time it opens.",
+  "notes": "Weekly points and THE BASHBOSH of the week with a countdown. Groups with text and voice chat. Buzz with no limit for chosen players.",
   "date": "2026-11-30",
-  "sig": "JMmnQWBswdjmJug/EZnirxlAhsCeovFFbwF+XkoUrBzcXTIwTkUrHe23iItsufPO+BUGax5/lGbMiLgMYX51AQ=="
+  "sig": "CAVUIEyXETlxkCD7tpHzsP79/nJnj/CHNEwCSMFbpa/lF0qTURfEZUxHLMy1pdFfxvTUWUpefreKnPsnY1vYBQ=="
 }
