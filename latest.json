@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "0.3.18",
-  "file": "bashbosh-0.3.18.bbup",
-  "size": 3062342,
-  "sha256": "56730d970179110fa191a3484d3aa819609de90ef456fd0fe4123f9c5baeebff",
+  "version": "0.3.20",
+  "file": "bashbosh-0.3.20.bbup",
+  "size": 3074001,
+  "sha256": "a2fe64c9f2fd9a5200d5b105673b5bff366f11c755af2979161d7b41fd00a1d3",
   "shell": "45.5.0",
-  "notes": "Medal of Honor full screen hides the macOS menu bar",
+  "notes": "",
   "date": "2026-12-01",
-  "sig": "31oJQWabHIDUO61Y9gwHFq+hRwLjLhA9HLIvPUYEGadt/Xi57Gwd7YDkp+C/ZVyk9Yf8FpcI32Q0jLklAAHVBg=="
+  "sig": "kU4LIsMUNKKv847TU3V6Ag7Lcjs+W5TG4WVRDgjVqgxbvcUxf29XrY4/X8S/1QtUCH3V0hEzrvhzgpUf2hvxCA=="
 }
