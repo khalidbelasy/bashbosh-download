@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "0.3.22",
-  "file": "bashbosh-0.3.22.bbup",
-  "size": 3102869,
-  "sha256": "4551088d8e44d774ee65492e6ee92a665d640d64702b6e2f356e3cac6294c975",
+  "version": "0.3.24",
+  "file": "bashbosh-0.3.24.bbup",
+  "size": 3752643,
+  "sha256": "59db4d2f22402ea1c48d393bd23a39b8742a3306d5e6e0177463f07e7ba12e40",
   "shell": "45.5.0",
-  "notes": "Voice notes, offline inbox, calls, on-screen bubbles and Buzz, frames, BashBosh of the Week crown, Half-Life map pictures and scoreboard, WASD keyboard check",
+  "notes": "Kiss Buzz, award frames, profiles with a wall, 24-hour status, movable chat bubbles with voice notes, less lag.",
   "date": "2026-12-02",
-  "sig": "BpX3psgK1H5CVqYqDKHNNPn4j7vSGRpI4HzCCYBQutpHxac8i1Yzq0r68r/aS9TEk7df+CvxcfGrZDCYXlj+Bw=="
+  "sig": "Fx2dAE/q2kyVDIWIwAQBgBdB5QiNbRqLi/Yfv8o+GZItpCi5jtDTAVlzdlCtYS9uUZlSgWp2eSkmRR7ikuUvCw=="
 }
