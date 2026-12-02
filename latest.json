@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "0.3.24",
-  "file": "bashbosh-0.3.24.bbup",
-  "size": 3752643,
-  "sha256": "59db4d2f22402ea1c48d393bd23a39b8742a3306d5e6e0177463f07e7ba12e40",
+  "version": "0.3.25",
+  "file": "bashbosh-0.3.25.bbup",
+  "size": 4392637,
+  "sha256": "bf77e87f0ea3df6265fa6041e28f2de5a7d288dba6aaf3f31b69796b4bf09781",
   "shell": "45.5.0",
-  "notes": "Kiss Buzz, award frames, profiles with a wall, 24-hour status, movable chat bubbles with voice notes, less lag.",
+  "notes": "Hawash Buzz: press ✨ next to Buzz and choose Hawash.",
   "date": "2026-12-02",
-  "sig": "Fx2dAE/q2kyVDIWIwAQBgBdB5QiNbRqLi/Yfv8o+GZItpCi5jtDTAVlzdlCtYS9uUZlSgWp2eSkmRR7ikuUvCw=="
+  "sig": "q+clJC/UjgzTSi07OPStqaayGlX+eOFmtOdSBklxk2hw9+IWwumaj8nr3maOpw2ZD956NgK5Prl1xYj99uoDCw=="
 }
