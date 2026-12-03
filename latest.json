@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "0.3.25",
-  "file": "bashbosh-0.3.25.bbup",
-  "size": 4392637,
-  "sha256": "bf77e87f0ea3df6265fa6041e28f2de5a7d288dba6aaf3f31b69796b4bf09781",
+  "version": "0.3.26",
+  "file": "bashbosh-0.3.26.bbup",
+  "size": 5376102,
+  "sha256": "ba10476946d01738dee2cfbd4c8cf598d7a21fe637ab66b90113abe576eb55de",
   "shell": "45.5.0",
-  "notes": "Hawash Buzz: press ✨ next to Buzz and choose Hawash.",
-  "date": "2026-12-02",
-  "sig": "q+clJC/UjgzTSi07OPStqaayGlX+eOFmtOdSBklxk2hw9+IWwumaj8nr3maOpw2ZD956NgK5Prl1xYj99uoDCw=="
+  "notes": "",
+  "date": "2026-12-03",
+  "sig": "+nJRUKsY8HWOv0gTtDGz/819BCdqj104DWAH6eFRsGNT1VX2tFDMx6hz4L7odGzPiX/uojYe3VXki1HW0IruDw=="
 }
