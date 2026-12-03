@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "list": [
+    {
+      "version": "0.3.26",
+      "date": "2026-12-03",
+      "notes": [
+        "New Home: your profile first, What's New on top; BETA label",
+        "Update window shows everything new since your version",
+        "Friends dock and bubbles from the right side; voice notes: record, stop, preview, then send",
+        "Hold K in a match: Quick Buzz the other players (Random, Kiss, Hawash)",
+        "Weekly ranking: Rank, Player, Skill, Playtime, Score (80% skill, 20% playtime)",
+        "Bash of the Week every Friday 2 pm Cairo: reminder 1:45, 24 h celebration, rewards",
+        "Invitations with Accept & Join (online and LAN), Late Join for Half-Life and Medal of Honor",
+        "BashBosh stays in the menu bar when closed; Do not disturb and Appear offline",
+        "Network Doctor in Settings; Half-Life scoreboard top-left with larger text; smaller game packages"
+      ]
+    }
+  ],
+  "sig": "Bq4nIVvQKfIfHxmNql/B1aQxs+qXx3qjCzze8LPkjb3pJ+zRCjD5guwKBXO35d2k11mxzTVKcpACfUNpGtsCAw=="
+}
