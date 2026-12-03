@@ -2,6 +2,15 @@
   "v": 1,
   "list": [
     {
+      "version": "0.3.28",
+      "date": "2026-12-03",
+      "notes": [
+        "Much lower ping online: Half-Life and Medal of Honor connect players directly to each other instead of through the server abroad. If a router blocks it, the server takes over by itself.",
+        "Smoother Half-Life: 100 updates a second each way, and what you see is 80 ms more recent. Medal of Honor sends your moves up to 100 times a second.",
+        "When a new version is out, the first thing BashBosh shows is \"Welcome! Update to …\", with your version and the new one."
+      ]
+    },
+    {
       "version": "0.3.27",
       "date": "2026-12-03",
       "notes": [
@@ -26,5 +35,5 @@
       ]
     }
   ],
-  "sig": "1LRJvlCZUV/dYntgASI4HRMdCV7+D7LmAYXciomU9Yang1VIx/Uo6f75AF5gRFAvccdv0eEnmwUYRpbu2JkpBQ=="
+  "sig": "4t0GKCB3J1VV7CNCDhdMXf9UqNIrFJ5fq2hJLD1FMd/m3+Jy36oVPXpALkWp+6uejF/8Ika34B4C4ENeR4G8Bg=="
 }
