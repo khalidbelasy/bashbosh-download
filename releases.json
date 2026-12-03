@@ -2,6 +2,15 @@
   "v": 1,
   "list": [
     {
+      "version": "0.3.27",
+      "date": "2026-12-03",
+      "notes": [
+        "Updates now install by themselves: no press needed. Never during a game or a voice call: BashBosh waits until you finish.",
+        "New weekly score: every 10 minutes in a game is 1 point (6 an hour), plus wins and draws, plus a Skill bonus of up to 10 points for every online match BashBosh can measure.",
+        "Admin: online members show in green and the list updates live with the real version each member runs."
+      ]
+    },
+    {
       "version": "0.3.26",
       "date": "2026-12-03",
       "notes": [
@@ -17,5 +26,5 @@
       ]
     }
   ],
-  "sig": "Bq4nIVvQKfIfHxmNql/B1aQxs+qXx3qjCzze8LPkjb3pJ+zRCjD5guwKBXO35d2k11mxzTVKcpACfUNpGtsCAw=="
+  "sig": "1LRJvlCZUV/dYntgASI4HRMdCV7+D7LmAYXciomU9Yang1VIx/Uo6f75AF5gRFAvccdv0eEnmwUYRpbu2JkpBQ=="
 }
