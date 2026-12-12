@@ -2,6 +2,16 @@
   "v": 1,
   "list": [
     {
+      "version": "0.3.32",
+      "date": "2026-12-12",
+      "notes": [
+        "LAN and Online under the game: Open a game and press LAN or Online: make the room, set the players, map and rules, invite, get Ready and start, all in one place. The old tabs are gone.",
+        "Open rooms on Home: Every open room, LAN and Online, shows on Home with Join, and the game shows how many rooms it has. A bar on every page takes you back to your room.",
+        "Controls for each game: Controls under a game shows what every button does in that game and which key it is on. Change it for that game only: pick the action, or pick the key.",
+        "Medal of Honor starts right: the host opens in the match, and your keys work from the start."
+      ]
+    },
+    {
       "version": "0.3.31",
       "date": "2026-12-12",
       "notes": [
@@ -63,5 +73,5 @@
       ]
     }
   ],
-  "sig": "ksMt4giKpA7aQp77t0R0nAhmPJL7o0fLlAcrbcYwEQ4ypBc0pBoZY8Rcx1yQHxck0da5RujiY1TEUaEy8CaXDw=="
+  "sig": "nyhGJFAgw+TIpvhfIKosrh7Rll3cHUvyV0cNmGNkGfJHdCNZI14M71WdtrTzbA/a7ZK6f0gne7a2BTMFaEhDBA=="
 }
