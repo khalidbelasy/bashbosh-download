@@ -2,6 +2,14 @@
   "v": 1,
   "list": [
     {
+      "version": "0.3.33",
+      "date": "2026-12-12",
+      "notes": [
+        "My Memes, make your own Buzz: Press ✨ beside a friend, then +. Drop a picture or a video, choose up to 5 seconds, and BashBosh removes a green, blue, red, black or white background by itself. You approve it or try again.",
+        "Keep a friend's meme: A hollow star stands beside every meme a friend sends you. Press it, on the screen or later in the chat, and the meme is in your own list."
+      ]
+    },
+    {
       "version": "0.3.32",
       "date": "2026-12-12",
       "notes": [
@@ -73,5 +81,5 @@
       ]
     }
   ],
-  "sig": "nyhGJFAgw+TIpvhfIKosrh7Rll3cHUvyV0cNmGNkGfJHdCNZI14M71WdtrTzbA/a7ZK6f0gne7a2BTMFaEhDBA=="
+  "sig": "um6K0FoDY7XEHT9w8x9G8rUoKdlKWHdFUKADJYKM3Y2bT/o6QDgjPe6TqXj7Qrwu8etZ2Q4ChdajVSMAi9BYAg=="
 }
