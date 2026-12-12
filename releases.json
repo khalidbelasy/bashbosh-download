@@ -2,6 +2,17 @@
   "v": 1,
   "list": [
     {
+      "version": "0.3.31",
+      "date": "2026-12-12",
+      "notes": [
+        "God of War on any Mac: The new package brings everything the game needs. No Tekken 3 first, no restart after the install. Quick save (F5–F8) works in it now.",
+        "One keyboard setup: The move keys you set once now work in Medal of Honor, Half-Life and BashBosh games too, and in games you install later.",
+        "Requests on Home: For the admin: new account requests show on Home, with Approve, Reject and Hide.",
+        "You in People: You are at the top of the People list, and you can Buzz yourself to see and hear any Buzz.",
+        "One ranking sheet: This week and this month side by side, with each player's name next to the picture."
+      ]
+    },
+    {
       "version": "0.3.29",
       "date": "2026-12-07",
       "notes": [
@@ -52,5 +63,5 @@
       ]
     }
   ],
-  "sig": "3rN9FRrJwwbRPnep1P9IhirBUGr2F6w5VuTIc+jIV5PKrj0FnX+0goK6YpeJULTsDbrUUClXkvqiRVogfS6ABg=="
+  "sig": "ksMt4giKpA7aQp77t0R0nAhmPJL7o0fLlAcrbcYwEQ4ypBc0pBoZY8Rcx1yQHxck0da5RujiY1TEUaEy8CaXDw=="
 }
