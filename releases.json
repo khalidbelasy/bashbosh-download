@@ -2,6 +2,16 @@
   "v": 1,
   "list": [
     {
+      "version": "0.3.39",
+      "date": "2026-12-13",
+      "notes": [
+        "Wins and kills count: BashBosh reads the real result of your matches, kills in Half-Life and Medal of Honor, and who won in Red Alert, Red Alert 2 and Mental Omega. A win is 10 points, a draw 5, a kill 1.",
+        "Feedback tab: Something is broken, or you have an idea? Write it, add up to 3 screenshots, and it goes straight to the admin.",
+        "Hear who comes and goes: A soft sound when a friend comes online, and another when they go offline. Turn it off in Settings.",
+        "Fixes: PlayStation 1 packages install on a new computer. 3D Frog Frenzy starts on a computer where it never ran before."
+      ]
+    },
+    {
       "version": "0.3.33",
       "date": "2026-12-12",
       "notes": [
@@ -81,5 +91,5 @@
       ]
     }
   ],
-  "sig": "um6K0FoDY7XEHT9w8x9G8rUoKdlKWHdFUKADJYKM3Y2bT/o6QDgjPe6TqXj7Qrwu8etZ2Q4ChdajVSMAi9BYAg=="
+  "sig": "wp4fpMb+y4tUCn99kA+6JsGi5FaBUNQ/YbjiNEMsF6g8g1+QfVRdN3LMi9PqXagR5fyiD1WpeXJGRIkAS7K1CQ=="
 }
