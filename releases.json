@@ -2,6 +2,21 @@
   "v": 1,
   "list": [
     {
+      "version": "0.3.43",
+      "date": "2026-12-14",
+      "notes": [
+        "THE BASHBOSH of the week shows with the full name in the top bar. Online, LAN and the version sit in one row on the left and stay there when you hide the Friend list."
+      ]
+    },
+    {
+      "version": "0.3.42",
+      "date": "2026-12-14",
+      "notes": [
+        "The tabs are back in the top bar. Online, LAN and the version now sit on the left, above your Friend list.",
+        "Friends online notes also show on your screen, bottom left, when you are in another app. Turn them on or off in Settings → Notifications."
+      ]
+    },
+    {
       "version": "0.3.41",
       "date": "2026-12-14",
       "notes": [
@@ -110,5 +125,5 @@
       ]
     }
   ],
-  "sig": "ObZDrAgftW+n9VrhcKcM31sh8eThcEqcBd6+S15vp64l+2HFRyTrtiXphDI9bR7weP83fwOCSo6tDXgGeeOQDw=="
+  "sig": "5A3gqFTA3ec5l4zHxyL/WOHYiSQ6xkjhCApDv2u/QDbn48GD8JSpi/Nhgtn+/k4cfVgLF0nxMgj0bMPIKjgUCg=="
 }
