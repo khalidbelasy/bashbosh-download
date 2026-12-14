@@ -2,6 +2,18 @@
   "v": 1,
   "list": [
     {
+      "version": "0.3.40",
+      "date": "2026-12-14",
+      "notes": [
+        "Quick Guide: ranking, tiers and rewards, BashBosh of the Week, keyboard shortcuts and what is new, in five short screens. Open it again any time in Settings.",
+        "See who comes and goes: a small note at the bottom left when a friend comes online or goes offline. Never during a game. Turn it off in Settings.",
+        "Diamond frames for THE BASHBOSH: the winner of the week wears the Diamond frames for 5 days, whatever their tier.",
+        "Locked rewards show what they need: press a locked frame to see its tier and how many points are left.",
+        "Cut out your meme by hand: Lasso, Pen, Quick Selection and BashBosh Select, with a live see-through preview.",
+        "A tidier top bar, and clearer connection errors that say why the server cannot be reached."
+      ]
+    },
+    {
       "version": "0.3.39",
       "date": "2026-12-13",
       "notes": [
@@ -91,5 +103,5 @@
       ]
     }
   ],
-  "sig": "wp4fpMb+y4tUCn99kA+6JsGi5FaBUNQ/YbjiNEMsF6g8g1+QfVRdN3LMi9PqXagR5fyiD1WpeXJGRIkAS7K1CQ=="
+  "sig": "O1P2YhYbvBSDfw7QR/YJm6ksnf8XRZrXkCkInnz4Cmm6Dl1mstu0hdizwe5O/6i1LlJQAxP06GgET5yMlNLJCA=="
 }
