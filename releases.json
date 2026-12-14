@@ -2,6 +2,13 @@
   "v": 1,
   "list": [
     {
+      "version": "0.3.44",
+      "date": "2026-12-14",
+      "notes": [
+        "Your name is back beside your picture in the top bar, next to the full name of THE BASHBOSH."
+      ]
+    },
+    {
       "version": "0.3.43",
       "date": "2026-12-14",
       "notes": [
@@ -125,5 +132,5 @@
       ]
     }
   ],
-  "sig": "5A3gqFTA3ec5l4zHxyL/WOHYiSQ6xkjhCApDv2u/QDbn48GD8JSpi/Nhgtn+/k4cfVgLF0nxMgj0bMPIKjgUCg=="
+  "sig": "5CW75qgmYKorh9EUoYyTLioCIamN+dDXcUHZWOf/t9Fwet58FepZDToDF43Lui74orMhYCyld4NBLlPopqE4AA=="
 }
