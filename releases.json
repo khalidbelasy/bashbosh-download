@@ -2,6 +2,13 @@
   "v": 1,
   "list": [
     {
+      "version": "0.3.41",
+      "date": "2026-12-14",
+      "notes": [
+        "Fix: sign-in, profiles, rankings and the Quick Guide work again (\"Server error (428)\" in 0.3.40)."
+      ]
+    },
+    {
       "version": "0.3.40",
       "date": "2026-12-14",
       "notes": [
@@ -103,5 +110,5 @@
       ]
     }
   ],
-  "sig": "O1P2YhYbvBSDfw7QR/YJm6ksnf8XRZrXkCkInnz4Cmm6Dl1mstu0hdizwe5O/6i1LlJQAxP06GgET5yMlNLJCA=="
+  "sig": "ObZDrAgftW+n9VrhcKcM31sh8eThcEqcBd6+S15vp64l+2HFRyTrtiXphDI9bR7weP83fwOCSo6tDXgGeeOQDw=="
 }
