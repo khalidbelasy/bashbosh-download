@@ -2,6 +2,25 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.1",
+      "date": "2026-12-20",
+      "notes": [
+        "Your profile: A new Profile tab at the top, after Settings.",
+        "You on Home: Your own card now stands big on Home, next to BashBosh of the Week.",
+        "Library: The top row is now Install, Arrange and Uninstall. Scroll the shelf sideways and it never ends.",
+        "New points: A win is 5 points and a draw is 1. A kill is half a point in Half-Life and Medal of Honor. Only matches against real players count.",
+        "Points by game: In CTR a cup win is 5 and a single race win is 1. In PES a match win is 3, and each goal a team scores after its fifth is 1 more point. Play time still counts: 1 point every 10 minutes, up to 3 hours a day.",
+        "How points work: The Ranking page now shows the rank table first, then the player cards, and at the end a table of every game and how its points are counted.",
+        "Ranking updates live: Your points move while you play, without reopening the page.",
+        "Wins on your card: Every player card now shows your wins of all time.",
+        "Crash Team Racing: Race and cup results now count for the ranking.",
+        "PES online: The same Who plays? board as on LAN, to pick the teams before the match.",
+        "Video memes: The cut now follows the person through the whole video, with soft edges on hair and fur. After the update, BashBosh gets the video tools by itself once (about 50 MB).",
+        "Updates: If a download stops, BashBosh tries the other download source after 45 seconds instead of waiting.",
+        "Fixes: The room bar no longer covers other things. The Mental Omega picture faces the right way."
+      ]
+    },
+    {
       "version": "4.0.0",
       "date": "2026-12-20",
       "notes": [
@@ -154,5 +173,5 @@
       ]
     }
   ],
-  "sig": "BLeRj7xZhCmaoMOT03LgJzD0A4mGZYO23Si5E4PJPVDfNT3t2CnkvnDwvJymFQnbWIq7VEGp0FkXC0aY3a85Aw=="
+  "sig": "tBhNtK78tcDuBmPPYi3PzHZ/jpF/d3Yu9NmUVZr0qQyjACQAnr5mQWNR4yj5PPhqRWRMG2dBn+57ND7kfD3IAw=="
 }

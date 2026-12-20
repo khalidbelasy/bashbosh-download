@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "4.0.0",
-  "file": "bashbosh-4.0.0.bbup",
-  "size": 63110063,
-  "sha256": "d9ade40364399f5c424fc006695a33eb54343e71f9b72d23cfc3c80c186d1e0f",
+  "version": "4.0.1",
+  "file": "bashbosh-4.0.1.bbup",
+  "size": 63336761,
+  "sha256": "394f41b794613a7f61f94eae8184c845c31b4ea794cdac9f8338d2fb8ac38250",
   "shell": "45.5.0",
-  "notes": "BashBosh 4.0.0: a new look, player cards, Crash Team Racing, PES 2018 and more.",
+  "notes": "",
   "date": "2026-12-20",
-  "sig": "gk5W3K/b3K6RGWLy0U0p1khsaxv20l+qTiS6hf8XhyhJB7d3RrUg2PU1Spxvyars2g4TZbvQ8pv/TzxmQqHCDw=="
+  "sig": "JVsYtVCliFOPKjG7Ny5QQ257zh2OJI5tQs3GokWuIn5R4JB1M001zxLJzYgVCYpPKEFxoia1OiDmQCKpl0+HBA=="
 }
