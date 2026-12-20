@@ -2,6 +2,28 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.0",
+      "date": "2026-12-20",
+      "notes": [
+        "A new look: Electric Blue, a new opening film and a new app icon. The game you choose fills the whole window.",
+        "Home and Library: Home shows BashBosh of the Week, what is new, open rooms and the newest games. The Library has your games, with filters and search.",
+        "One Multiplayer button: Press Multiplayer on a game and choose LAN or Online. Controls, game files and screen mode are in Game details.",
+        "Friends on the right: You are at the top, then BashBosh of the Week and everyone online. Offline friends open with the arrow.",
+        "Player cards: Your card is your picture everywhere in BashBosh: a number, your photo and real numbers for Skill, wins, kills and hours. Choose its design in Edit profile. Your points this month lift it: Colour, Silver, Gold, Diamond, Mythic. See all of them in Ranking.",
+        "Cards that move: Your card comes alive when you open BashBosh, and each new level has its own animation. Reduce Motion keeps the cards still.",
+        "Your photo on your card: In Edit profile, upload a picture and choose: Smart cut finds the person, Select by hand, or Full photo. Move, size and turn it right on the card.",
+        "Click to cut out: On a Mac, the new Click tool selects a whole person or thing with one click, for your card picture and for memes. Click more to add, Alt-click to take a part away.",
+        "Crowns over the champion: Two 3D gold crowns turn over BashBosh of the Week and knock together, with a sound you can turn off in Settings.",
+        "Diamond Crown from the 3rd win: Win the week 3 times in a month (it was 4) and three gold crowns become a turning Diamond Crown, kept through next month.",
+        "Crash Team Racing: Up to 8 people on LAN and online, Mac and Windows together, each with the full screen. Race, cup or battle: choose the track, your racer and your place in the BashBosh room. The multiplayer is experimental. The game needs its own package.",
+        "PES 2018: Choose who plays Home and Away, with the keyboard or controllers, then play offline, on LAN or online. LAN and online are experimental. The game needs its own package.",
+        "Real game pictures: Nine games show their own artwork on the cards and across the whole window.",
+        "Every page in the new look: Inbox, Ranking, Feedback and Settings match Home and the Library. Settings are in groups, with a switch for each choice.",
+        "Easier game install: Press Install and choose the game package. BashBosh sets up the rest for your Mac or Windows PC.",
+        "Smaller updates: After this big update, BashBosh downloads only the files that changed."
+      ]
+    },
+    {
       "version": "0.3.44",
       "date": "2026-12-14",
       "notes": [
@@ -132,5 +154,5 @@
       ]
     }
   ],
-  "sig": "5CW75qgmYKorh9EUoYyTLioCIamN+dDXcUHZWOf/t9Fwet58FepZDToDF43Lui74orMhYCyld4NBLlPopqE4AA=="
+  "sig": "BLeRj7xZhCmaoMOT03LgJzD0A4mGZYO23Si5E4PJPVDfNT3t2CnkvnDwvJymFQnbWIq7VEGp0FkXC0aY3a85Aw=="
 }
