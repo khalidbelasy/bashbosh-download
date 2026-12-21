@@ -2,6 +2,14 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.3",
+      "date": "2026-12-21",
+      "notes": [
+        "PES 2018 starts again: in 4.0.2 it could stop on a loading screen and never open.",
+        "PES 2018 ball: the ball is solid and white instead of see-through, and the picture stays as sharp as before. The first start after this update takes a little longer."
+      ]
+    },
+    {
       "version": "4.0.2",
       "date": "2026-12-21",
       "notes": [
@@ -186,5 +194,5 @@
       ]
     }
   ],
-  "sig": "KFmmVUbQryHXu3GeLXimpX93bJPqS0WZp3w/KLJtj35FwTiMZccRg3ftRDX0R9c2r8auNxUHGzQvKpaSgY0BDA=="
+  "sig": "XiXDwixB56ahV/ufxD/kmA24yYVODqTgWsdEceCQe5CGnJcSpYS4ev+uW/QCc1fT8j9czdrenibP1ER2PD5CBw=="
 }
