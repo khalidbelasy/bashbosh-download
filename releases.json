@@ -2,6 +2,19 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.2",
+      "date": "2026-12-21",
+      "notes": [
+        "PES 2018 points on LAN: BashBosh now reads the score straight from the game while you play, so a LAN match win, draw and goals count for the ranking. The first LAN matches check which side each computer plays.",
+        "PES 2018 smoother: settings to cut the stutter when the ball goes out, after a goal and during celebrations.",
+        "PES 2018 controllers: a controller works without opening macOS Settings to allow it.",
+        "Crash Team Racing: every race and cup of a sitting counts, not only the last one.",
+        "Tekken 3: matches between two BashBosh players now count: 2 points a match.",
+        "Quiet while you play: BashBosh's sounds and controller moves stop while a game is open.",
+        "PHAROUH cards: your picture now follows the shape of the card art, and what you save in the photo editor is what shows on your card."
+      ]
+    },
+    {
       "version": "4.0.1",
       "date": "2026-12-20",
       "notes": [
@@ -173,5 +186,5 @@
       ]
     }
   ],
-  "sig": "tBhNtK78tcDuBmPPYi3PzHZ/jpF/d3Yu9NmUVZr0qQyjACQAnr5mQWNR4yj5PPhqRWRMG2dBn+57ND7kfD3IAw=="
+  "sig": "KFmmVUbQryHXu3GeLXimpX93bJPqS0WZp3w/KLJtj35FwTiMZccRg3ftRDX0R9c2r8auNxUHGzQvKpaSgY0BDA=="
 }
