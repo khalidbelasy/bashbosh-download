@@ -2,6 +2,15 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.7",
+      "date": "2026-12-22",
+      "notes": [
+        "PES 2018 picks the quality that suits your computer by itself: best quality on a strong one, a light mode (720p) on a weak one, and OpenGL when the graphics card is old. It tells you when it does.",
+        "If PES 2018 cannot start in the best quality, BashBosh asks once and starts it in light mode. You can change it under Game details, Quality.",
+        "Medal of Honor: the black console no longer covers the menu at start."
+      ]
+    },
+    {
       "version": "4.0.6",
       "date": "2026-12-22",
       "notes": [
@@ -231,5 +240,5 @@
       ]
     }
   ],
-  "sig": "k8kTIDfwzmhz0b8aNvU3SwdwbmIaI7JN+/FAiuot+64yl5T9LzcCzuNTf5XdLrM/ktl39V8pYqhhN53Nj4l+CA=="
+  "sig": "/XE+nU3vB4t77mq3QFT4dTtagexuVYPQiFgLMsyBgnncUFaJz+3GsIbTzFwuLecjCFDS5kT2MYON8g/s5OQMDg=="
 }
