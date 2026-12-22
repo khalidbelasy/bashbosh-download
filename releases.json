@@ -2,6 +2,22 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.5",
+      "date": "2026-12-22",
+      "notes": [
+        "Crash Team Racing: rockets and bombs now hit the player you see them hit. Racers no longer disappear. The invisibility weapon is out of battles.",
+        "Crash Team Racing: a short internet cut does not split the race any more. You come back to the same race, and everybody goes to the next cup track together.",
+        "Crash Team Racing: at the end the game closes by itself and BashBosh shows the podium, with each player's name under the racer.",
+        "New Crash Team Racing points. Race: 1, a half, a third, a quarter. Cup: 5, 3, 1. Battle: 2, 1, a half.",
+        "A match is running? Press Wait to join, and you come in by yourself when it ends. Half-Life and Medal of Honor still let you in at once.",
+        "Online means the person is really using BashBosh. Open in the background is Away, and makes no notification.",
+        "Chat bubbles answer every click: open, close, or ✕. The inbox is a box of cards now. Voice notes: record, then Send.",
+        "Cards show how many points you still need.",
+        "USB controllers that are not Xbox or PlayStation work now. In Controls, press Set up this controller to teach BashBosh the buttons.",
+        "Two controllers: Controls shows Player 1 and Player 2, each with their own buttons."
+      ]
+    },
+    {
       "version": "4.0.4",
       "date": "2026-12-22",
       "notes": [
@@ -205,5 +221,5 @@
       ]
     }
   ],
-  "sig": "Pw3qF+NHfeb2TohanTgVtGxAHLiWxJN4LJUxP77m33iZiaFSFio2kIffYHW3O+YV/fkukaFxN4DmXcZc7gchCA=="
+  "sig": "1QbReqa8NdoSViWnuTh4NjXOSy5BqY3vb3iBAnB8h71ZBq9qsQkYOtKyoJeoaZJ2vHVzf5Fd3mW2wvwVJ05fAw=="
 }
