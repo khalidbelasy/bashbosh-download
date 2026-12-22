@@ -2,6 +2,14 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.10",
+      "date": "2026-12-22",
+      "notes": [
+        "Fixed: an Xbox controller still did nothing in PES 2018 on some Macs.",
+        "PES 2018: a controller is player 1 before the keyboard on the same side."
+      ]
+    },
+    {
       "version": "4.0.9",
       "date": "2026-12-22",
       "notes": [
@@ -258,5 +266,5 @@
       ]
     }
   ],
-  "sig": "OY8UTh7jmeNcim8WZGqmKczgvtN2uwzqsM+eytGPfFU8Z9v1t+1ICEHIJT36d0rhxZQFrwEe9OY32wTicyBDDg=="
+  "sig": "N1k5t2ZmWstK4ltk/iHZe1QdM/8hFrcui6ipG+ptoqFiL4eIuVYfns64cbh2uCxf+SlgXEp01bNU5Kiduz41Dw=="
 }
