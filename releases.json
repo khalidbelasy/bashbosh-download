@@ -2,6 +2,17 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.4",
+      "date": "2026-12-22",
+      "notes": [
+        "Beta. New card animation: when you reach a higher card, it turns from the old one to the new one, with your picture and name, as soon as you are back from the game.",
+        "Home is Electric Blue now.",
+        "Lighter: moving cards and Home use less of the computer and look the same. Nothing moves behind a running game.",
+        "Typing in the search is no longer interrupted when a friend comes online.",
+        "Your settings keep a safe copy, so a damaged file no longer loses them."
+      ]
+    },
+    {
       "version": "4.0.3",
       "date": "2026-12-21",
       "notes": [
@@ -194,5 +205,5 @@
       ]
     }
   ],
-  "sig": "XiXDwixB56ahV/ufxD/kmA24yYVODqTgWsdEceCQe5CGnJcSpYS4ev+uW/QCc1fT8j9czdrenibP1ER2PD5CBw=="
+  "sig": "Pw3qF+NHfeb2TohanTgVtGxAHLiWxJN4LJUxP77m33iZiaFSFio2kIffYHW3O+YV/fkukaFxN4DmXcZc7gchCA=="
 }
