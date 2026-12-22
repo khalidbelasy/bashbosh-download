@@ -2,6 +2,15 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.13",
+      "date": "2026-12-22",
+      "notes": [
+        "Red Alert 2, Yuri's Revenge and Mental Omega: a match no longer ends with \"Reconnection Error\" when one computer differs from the others. The game puts it right by itself in about a second and goes on.",
+        "If the internet or the server drops, the match waits up to 10 minutes and continues from the same moment.",
+        "A new game engine (about 40 MB) downloads by itself the first time you open this version. Everyone in the room needs it."
+      ]
+    },
+    {
       "version": "4.0.12",
       "date": "2026-12-22",
       "notes": [
@@ -282,5 +291,5 @@
       ]
     }
   ],
-  "sig": "eGUt9SMaqdxkHhAIlSPWroDPZ4qWmjK35KOnqX6BiwxxlRtlcaj8vgy+lPkTc/kpGrHK6QFm2CKEDhE4VOZXAg=="
+  "sig": "1cRbA7JUA/pVB4kTCXhT4SERsomF+AJE9yVAGRlWk30beqfEQKXExgPyctcJ2f2tNReNIA0HvtLjxqhh4aftCQ=="
 }
