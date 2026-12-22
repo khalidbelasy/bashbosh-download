@@ -2,6 +2,15 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.8",
+      "date": "2026-12-22",
+      "notes": [
+        "PES 2018 on an older Windows PC: BashBosh tells you when the free Vulkan Runtime is missing and opens its download. It is needed once.",
+        "PES 2018 finds out by itself when a graphics card is too old for Vulkan, and draws with OpenGL.",
+        "Fixed: PES 2018 stopped with \"vulkan-1.dll was incorrectly installed\"."
+      ]
+    },
+    {
       "version": "4.0.7",
       "date": "2026-12-22",
       "notes": [
@@ -240,5 +249,5 @@
       ]
     }
   ],
-  "sig": "/XE+nU3vB4t77mq3QFT4dTtagexuVYPQiFgLMsyBgnncUFaJz+3GsIbTzFwuLecjCFDS5kT2MYON8g/s5OQMDg=="
+  "sig": "7gGFvSN6aczqTlpO6jxby38iuZrYktR8IHbAw6nSSH+avF+oXiG/VT3YUb9TtErDgeSFpGlCiSWTp2tq1DREBQ=="
 }
