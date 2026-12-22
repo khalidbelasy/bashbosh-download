@@ -2,6 +2,16 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.6",
+      "date": "2026-12-22",
+      "notes": [
+        "Ranking: Skill now shows the points you win: places, wins, goals and kills.",
+        "Ranking: a new Time column shows the points for play time. Skill + Time = your points.",
+        "Crash Team Racing: a race shorter than 3 minutes now counts. Before, its points were lost.",
+        "Player cards: SKILL shows the same Skill points, for this month."
+      ]
+    },
+    {
       "version": "4.0.5",
       "date": "2026-12-22",
       "notes": [
@@ -221,5 +231,5 @@
       ]
     }
   ],
-  "sig": "1QbReqa8NdoSViWnuTh4NjXOSy5BqY3vb3iBAnB8h71ZBq9qsQkYOtKyoJeoaZJ2vHVzf5Fd3mW2wvwVJ05fAw=="
+  "sig": "k8kTIDfwzmhz0b8aNvU3SwdwbmIaI7JN+/FAiuot+64yl5T9LzcCzuNTf5XdLrM/ktl39V8pYqhhN53Nj4l+CA=="
 }

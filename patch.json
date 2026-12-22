@@ -1,10 +1,10 @@
 {
-  "version": "4.0.5",
-  "from": "4.0.4",
-  "file": "bashbosh-4.0.4-4.0.5.bbpatch",
-  "size": 433868,
-  "sha256": "e876b90e04ec9443d09c70449aaaf79580633997ed8bc5846eb0232312e0d92f",
+  "version": "4.0.6",
+  "from": "4.0.5",
+  "file": "bashbosh-4.0.5-4.0.6.bbpatch",
+  "size": 252924,
+  "sha256": "7bf3196cf2f48e556b2a9d5c2105f79ae2c5ef72d6e3c3bb3699a2f8f04134a5",
   "v": 1,
   "kind": "patch",
-  "sig": "y2/0I5sryi7BKybg4JB8kSNoZYS04gtg0b0V8O3dLQCHtR2OFCn0X+yGRN6RG04iF11NUVphfr9CMSlPiBleBQ=="
+  "sig": "3bgoAB3BgKxLHZqyVTFOkqIGSrK3ibtCq9ldb7FmDXkIsh9vhPZ77ST1N+OGu8xEkQznTgPhRoJvuz/vFsMMBg=="
 }
