@@ -2,6 +2,22 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.12",
+      "date": "2026-12-22",
+      "notes": [
+        "Red Alert 2 and Yuri's Revenge online: the room now has the same choices as LAN: maps, money, speed, units, and each player's country and colour. Start opens the match for everyone.",
+        "Everyone in the online room needs this version."
+      ]
+    },
+    {
+      "version": "4.0.11",
+      "date": "2026-12-22",
+      "notes": [
+        "PES 2018 on LAN: press Start once and both computers go to team selection by themselves (Apple Silicon Macs).",
+        "PES 2018 on LAN: fixed the match room that the second player could not join."
+      ]
+    },
+    {
       "version": "4.0.10",
       "date": "2026-12-22",
       "notes": [
@@ -266,5 +282,5 @@
       ]
     }
   ],
-  "sig": "N1k5t2ZmWstK4ltk/iHZe1QdM/8hFrcui6ipG+ptoqFiL4eIuVYfns64cbh2uCxf+SlgXEp01bNU5Kiduz41Dw=="
+  "sig": "eGUt9SMaqdxkHhAIlSPWroDPZ4qWmjK35KOnqX6BiwxxlRtlcaj8vgy+lPkTc/kpGrHK6QFm2CKEDhE4VOZXAg=="
 }
