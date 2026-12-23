@@ -2,6 +2,15 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.18",
+      "date": "2026-12-23",
+      "notes": [
+        "New games no longer need an update of BashBosh: press Install, choose the package and play.",
+        "Updates are much smaller: parts that never change are downloaded once and not again.",
+        "The Steel Front film is smaller for new computers."
+      ]
+    },
+    {
       "version": "4.0.17",
       "date": "2026-12-23",
       "notes": [
@@ -329,5 +338,5 @@
       ]
     }
   ],
-  "sig": "ufkzrkM3l5PC1H/KLxh2N2lH5ZptUFjBIj2xg1NqtHGlt53gOibwRYLvJ50UE8ggiQ1p69fkhw+Qzr8/2+/9Ag=="
+  "sig": "vN3FHDhU+tEqPVyaOXONigwvhVpRzOIJNNYO/wkPwoE3qkG9E55BZWnNGehJdTvYB8GT4ZU/QLd8CxFaWQiZBw=="
 }
