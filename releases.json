@@ -2,6 +2,15 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.16",
+      "date": "2026-12-23",
+      "notes": [
+        "Steel Front is coming: a new game for BashBosh. Its trailer plays once after Welcome; press Skip to go on.",
+        "On Home the trailer plays without sound under New games. Press the sound button to hear it.",
+        "What’s New is now under the trailer."
+      ]
+    },
+    {
       "version": "4.0.15",
       "date": "2026-12-23",
       "notes": [
@@ -311,5 +320,5 @@
       ]
     }
   ],
-  "sig": "X1a81190WsOO20Av/qGPvFkTVLn0IBSZGJOZ7/OYpPAPZTZfd88sHePowWd8ObI9Cge8zIItijOExVNLetHKAg=="
+  "sig": "xWKOGs5aLDNNB1MnT5jd3OlmsHETvPHNaq0N5F1htKj9OI5RsFdJfhScn3bhmuRO3LH8JIRDP29RMLn0f578CQ=="
 }
