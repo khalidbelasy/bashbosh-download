@@ -2,6 +2,15 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.17",
+      "date": "2026-12-23",
+      "notes": [
+        "Steel Front is here: BashBosh's own strategy game. Build your base, lead your army and destroy the enemy.",
+        "Play alone against the computer, or 2 to 4 players on LAN and online: everyone for himself, or 2 against 2.",
+        "Press Install and choose Steel-Front.bbpkg."
+      ]
+    },
+    {
       "version": "4.0.16",
       "date": "2026-12-23",
       "notes": [
@@ -320,5 +329,5 @@
       ]
     }
   ],
-  "sig": "xWKOGs5aLDNNB1MnT5jd3OlmsHETvPHNaq0N5F1htKj9OI5RsFdJfhScn3bhmuRO3LH8JIRDP29RMLn0f578CQ=="
+  "sig": "ufkzrkM3l5PC1H/KLxh2N2lH5ZptUFjBIj2xg1NqtHGlt53gOibwRYLvJ50UE8ggiQ1p69fkhw+Qzr8/2+/9Ag=="
 }
