@@ -2,6 +2,17 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.15",
+      "date": "2026-12-23",
+      "notes": [
+        "New: Send files. Send photos, videos and whole folders to other members, near you or online. Press Send files over the friend list, or in the BashBosh menu near the clock.",
+        "Put a star on the people you send to most: they stay in Favorites.",
+        "If the line is cut, the transfer continues from the same place. While a game runs it goes slower by itself.",
+        "Both of you need this version. This is the first version: tell us when something does not work.",
+        "The Mac or Windows may ask once whether BashBosh may use the local network. Allow it, so that people near you can find you."
+      ]
+    },
+    {
       "version": "4.0.14",
       "date": "2026-12-23",
       "notes": [
@@ -300,5 +311,5 @@
       ]
     }
   ],
-  "sig": "HpVUqGMeoi0qbEci6yvbYDR5BxPuGTYj1c+IJWQmdwMgHFZGZOgBRNARF4Zn/FLGnS+rTlbyPvEGu5guGSl8DA=="
+  "sig": "X1a81190WsOO20Av/qGPvFkTVLn0IBSZGJOZ7/OYpPAPZTZfd88sHePowWd8ObI9Cge8zIItijOExVNLetHKAg=="
 }
