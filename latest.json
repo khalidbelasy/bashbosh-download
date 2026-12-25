@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "4.0.18",
-  "file": "bashbosh-4.0.18.bbup",
-  "size": 41094014,
-  "sha256": "07fbe98f6676495e9b992d302cd2af48cb7f25b77488030aca24caa5d0a0ccac",
+  "version": "4.0.19",
+  "file": "bashbosh-4.0.19.bbup",
+  "size": 41094250,
+  "sha256": "427c199b6933abe1d1aab4ae427c7a436a447099c3110a9adfdce19539aa7d2b",
   "shell": "45.5.0",
   "notes": "",
-  "date": "2026-12-23",
-  "sig": "bt8TpP/LmeTviFZ0fSi6m3P0Gprie0Yx/Y2UDWY0q2EiMOqR5YfCDZCIRhVY8vZNSoZGUBAPQSTG4xDTsuOvBQ=="
+  "date": "2026-12-25",
+  "sig": "g4Y2MXFn3OJkBpbHPq8ct4CmarBHlOCzbcq+StjktzS5NwMezJp+2SPnz2VVHLileShtXf9ciuyEQLfgHThZDQ=="
 }

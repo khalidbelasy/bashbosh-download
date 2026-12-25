@@ -2,6 +2,14 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.19",
+      "date": "2026-12-25",
+      "notes": [
+        "BashBosh of the Week wears one crown for 6 days. Win two weeks in a row and you wear two.",
+        "Win three weeks in a row for the Diamond Crown. You keep it for good."
+      ]
+    },
+    {
       "version": "4.0.18",
       "date": "2026-12-23",
       "notes": [
@@ -338,5 +346,5 @@
       ]
     }
   ],
-  "sig": "vN3FHDhU+tEqPVyaOXONigwvhVpRzOIJNNYO/wkPwoE3qkG9E55BZWnNGehJdTvYB8GT4ZU/QLd8CxFaWQiZBw=="
+  "sig": "8XdeqBIg2+iXmaxnEoUiVv0b7X0iWevHdcNZdGa3m9zMTImIMY2+er8CBFFBkMOPHBHnVSyM+pDJRJYXQCwDAg=="
 }
