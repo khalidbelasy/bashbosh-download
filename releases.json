@@ -2,6 +2,14 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.23",
+      "date": "2026-12-25",
+      "notes": [
+        "BashBoshes War, BashBosh's own shooter: five maps, two teams with rounds and money, or everyone for himself. Up to 8 people on LAN and online, or alone against the computer.",
+        "Open its page and press Install: BashBosh downloads the game, checks it and sets it up. If the connection breaks, it goes on from the same place."
+      ]
+    },
+    {
       "version": "4.0.21",
       "date": "2026-12-25",
       "notes": [
@@ -355,5 +363,5 @@
       ]
     }
   ],
-  "sig": "VBnGSpkWz6pJWxaf6T+iNLFCMmgJwa+s6U9z6lV0eYLnjFylvX8eUQLMLh8RdEPxioWhICQxdmBcB0TLklNGBw=="
+  "sig": "5e3HT8GpfflujxPd3J+pCMibrXyCe/RAB0OOsxTPUAAcdC6xvQokux2MkO7xcLmSJl4Vdx5m0/GZ5mDcw1LzBQ=="
 }
