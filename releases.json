@@ -2,6 +2,13 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.24",
+      "date": "2026-12-25",
+      "notes": [
+        "BashBoshes War: wins and kills now count in the ranking, right after each match. The host's computer reports them. From Friday 25 to Monday 28 December a win is 7 points and a kill is 1."
+      ]
+    },
+    {
       "version": "4.0.23",
       "date": "2026-12-25",
       "notes": [
@@ -363,5 +370,5 @@
       ]
     }
   ],
-  "sig": "5e3HT8GpfflujxPd3J+pCMibrXyCe/RAB0OOsxTPUAAcdC6xvQokux2MkO7xcLmSJl4Vdx5m0/GZ5mDcw1LzBQ=="
+  "sig": "RGZ/xQ45Ob/bXcNbW6yU9zseBIk6BshegGlZuLRUq8tauSCMyKv76DgRzayNnMTY/QGfvNjPxC66FNB9SghQBg=="
 }

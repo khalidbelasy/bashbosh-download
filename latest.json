@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "4.0.23",
-  "file": "bashbosh-4.0.23.bbup",
-  "size": 44173149,
-  "sha256": "004f156530947171c0debcce1f76d5bbc6bc041198ad6814c35222a9acb91928",
+  "version": "4.0.24",
+  "file": "bashbosh-4.0.24.bbup",
+  "size": 44174606,
+  "sha256": "10f859efd5c37358bbcec046b87c440b0d1e72219f1bc9c7636c77e44580ab89",
   "shell": "45.5.0",
-  "notes": "BashBoshes War is here. Open its page and press Install.",
+  "notes": "BashBoshes War: wins and kills count in the ranking.",
   "date": "2026-12-25",
-  "sig": "kTYRkp2HXrAWN+QZa2Xp+Z2X59et+mhIhEjc4cRK637i7yB0r7FPT+uYOEg0x6VlKbtjSbpRm3ug5fuWlw0FAA=="
+  "sig": "D4p71gCHhiQga/6flMI6U39i8xeIouc2ATlKsc5lMFndo1YiGagEm/UMiEFjPczjR/q54D9rfbEkBcg3R21QBw=="
 }
