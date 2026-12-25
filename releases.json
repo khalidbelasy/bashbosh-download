@@ -2,6 +2,15 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.21",
+      "date": "2026-12-25",
+      "notes": [
+        "The new Steel Front trailer: War of the Islands. It opens once, press Skip to pass it, and stays on Home.",
+        "Home is the place for the news: the newest trailer in front, the earlier ones under it, the new games and what changed.",
+        "All your play time counts for points: there is no daily limit any more."
+      ]
+    },
+    {
       "version": "4.0.19",
       "date": "2026-12-25",
       "notes": [
@@ -346,5 +355,5 @@
       ]
     }
   ],
-  "sig": "8XdeqBIg2+iXmaxnEoUiVv0b7X0iWevHdcNZdGa3m9zMTImIMY2+er8CBFFBkMOPHBHnVSyM+pDJRJYXQCwDAg=="
+  "sig": "VBnGSpkWz6pJWxaf6T+iNLFCMmgJwa+s6U9z6lV0eYLnjFylvX8eUQLMLh8RdEPxioWhICQxdmBcB0TLklNGBw=="
 }
