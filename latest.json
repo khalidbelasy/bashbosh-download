@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "4.0.27",
-  "file": "bashbosh-4.0.27.bbup",
-  "size": 47674008,
-  "sha256": "1cd86fefa33ea25ae3eba856962298717ea122a3c1782650e73ef8c10b8441da",
+  "version": "4.0.28",
+  "file": "bashbosh-4.0.28.bbup",
+  "size": 47679027,
+  "sha256": "008e391d786077a4ca0fd87abeaa8988f5324c4bb74f26854612383f556667b9",
   "shell": "45.5.0",
-  "notes": "Ranking: this week comes first, and the crown stays 6 and a half days.",
+  "notes": "",
   "date": "2026-12-26",
-  "sig": "0eXw1M361p23BpFNwIbgehuJj8MT7NUnTxsV+0cVNA4tfAHRKFiB2reC8Ndifm4A/J6qaMwg8zsH+PEv3bwNDQ=="
+  "sig": "OM0Xz8UbghodT1qQWEJbYXTJLqrT95Ed2V4oYkmMRhMtpxpxT7NWhJ/aj4vIzGptxnBJPe+0/T/zbtL5ZYf5Dw=="
 }

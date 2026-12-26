@@ -2,6 +2,14 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.28",
+      "date": "2026-12-26",
+      "notes": [
+        "Medal of Honor: kills on public servers count now. Open the game, join a server from its own menu and play: 4 kills are 1 point and a win is 3.",
+        "Medal of Honor with BashBosh players: 2 kills are 1 point, and a win is now 3 points."
+      ]
+    },
+    {
       "version": "4.0.27",
       "date": "2026-12-26",
       "notes": [
@@ -399,5 +407,5 @@
       ]
     }
   ],
-  "sig": "fhSxhHKPNrWZksG5XCe9snoBs7nlRhPHDEotE0kyXvj0VMh2LD8v3XVEZ2GkWjCmXk+Gdg4JYLL7wIjGhP2RAw=="
+  "sig": "TMVRF+PhFxTpCL3agByLPP99Yc2c/zordtQPH5MR99DL9WAtI2c3lwz/n3RlxUgS1eBNUOdLzHgy6kPfbgw5Aw=="
 }
