@@ -2,6 +2,14 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.27",
+      "date": "2026-12-26",
+      "notes": [
+        "Ranking: this week comes first, big and blue. It decides the next BashBosh of the Week. Then time, skill, and all the points of the month.",
+        "The crown of the BashBosh of the Week now stays 6 and a half days."
+      ]
+    },
+    {
       "version": "4.0.26",
       "date": "2026-12-26",
       "notes": [
@@ -391,5 +399,5 @@
       ]
     }
   ],
-  "sig": "iJofT930tbCmxHwxOJLpd30RKqH5JU0qHJ5f2HvztNrWzC/V35ICc19sYOVfFaRNfyPQaCqowANOJkkO4COJBg=="
+  "sig": "fhSxhHKPNrWZksG5XCe9snoBs7nlRhPHDEotE0kyXvj0VMh2LD8v3XVEZ2GkWjCmXk+Gdg4JYLL7wIjGhP2RAw=="
 }

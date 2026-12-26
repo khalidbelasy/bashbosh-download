@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "4.0.26",
-  "file": "bashbosh-4.0.26.bbup",
-  "size": 47673676,
-  "sha256": "fb82bd538942f6ba243d4ca350aa89a1e7880c0adb1febd0790c5172471d64ef",
+  "version": "4.0.27",
+  "file": "bashbosh-4.0.27.bbup",
+  "size": 47674008,
+  "sha256": "1cd86fefa33ea25ae3eba856962298717ea122a3c1782650e73ef8c10b8441da",
   "shell": "45.5.0",
-  "notes": "Home: the friend list no longer covers the boxes beside it.",
+  "notes": "Ranking: this week comes first, and the crown stays 6 and a half days.",
   "date": "2026-12-26",
-  "sig": "Ui2gzGxOKANrNAgeFUIrHJR56DjUr7GGyobqC/2xbQE3CsZPcO+WsCdFfFeT5KWJBFKTw90ZNIo/5DwvQR2oAQ=="
+  "sig": "0eXw1M361p23BpFNwIbgehuJj8MT7NUnTxsV+0cVNA4tfAHRKFiB2reC8Ndifm4A/J6qaMwg8zsH+PEv3bwNDQ=="
 }
