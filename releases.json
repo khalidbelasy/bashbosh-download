@@ -2,6 +2,20 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.25",
+      "date": "2026-12-26",
+      "notes": [
+        "BashBoshes War 0.5.0: press Update on the game's page (2 MB). Everyone in a match needs it.",
+        "Home lists your games that have a newer version: press Update there or on the game's page.",
+        "Steel Front 1.5.2, BashBoshes Original by Eslam Gamal: a map of islands, a navy, new vehicles and four army colours. It now installs and updates from its page with one press, no package needed.",
+        "Matches for 4, 8, 16 or 32 players. You choose the number of bots, and it stays the same when friends join.",
+        "Weapons: the sniper kills with one shot to the head, chest or belly, the shotgun kills up close, and one bazooka is hidden in every match. F strikes with the knife.",
+        "Portals stay for the whole match: middle mouse, Q for blue, E for red. Jumps reach the second floor.",
+        "A funny kill feed, last words between killer and victim, and healing places on every map.",
+        "Wins and kills count in the ranking, whether the match is made in BashBosh or in the game."
+      ]
+    },
+    {
       "version": "4.0.24",
       "date": "2026-12-25",
       "notes": [
@@ -370,5 +384,5 @@
       ]
     }
   ],
-  "sig": "RGZ/xQ45Ob/bXcNbW6yU9zseBIk6BshegGlZuLRUq8tauSCMyKv76DgRzayNnMTY/QGfvNjPxC66FNB9SghQBg=="
+  "sig": "Cljb2zmejEb2EP8fQpnpIUJ3MolIKN3996pHi0uRlYF/c4RPXuQSFmnhbX/bKNh512+3m/8g+StV5G2irRogAQ=="
 }
