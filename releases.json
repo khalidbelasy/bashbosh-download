@@ -2,6 +2,13 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.26",
+      "date": "2026-12-26",
+      "notes": [
+        "Home: the friend list no longer lies over the games to update and the open rooms."
+      ]
+    },
+    {
       "version": "4.0.25",
       "date": "2026-12-26",
       "notes": [
@@ -384,5 +391,5 @@
       ]
     }
   ],
-  "sig": "Cljb2zmejEb2EP8fQpnpIUJ3MolIKN3996pHi0uRlYF/c4RPXuQSFmnhbX/bKNh512+3m/8g+StV5G2irRogAQ=="
+  "sig": "iJofT930tbCmxHwxOJLpd30RKqH5JU0qHJ5f2HvztNrWzC/V35ICc19sYOVfFaRNfyPQaCqowANOJkkO4COJBg=="
 }

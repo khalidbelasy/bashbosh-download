@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "4.0.25",
-  "file": "bashbosh-4.0.25.bbup",
-  "size": 47673535,
-  "sha256": "afcb54f104df5022f6127445fc273bbd576c9822c287d724dbb5cb2a7c887a08",
+  "version": "4.0.26",
+  "file": "bashbosh-4.0.26.bbup",
+  "size": 47673676,
+  "sha256": "fb82bd538942f6ba243d4ca350aa89a1e7880c0adb1febd0790c5172471d64ef",
   "shell": "45.5.0",
-  "notes": "BashBoshes War 0.5.0 and Steel Front 1.5.2. Home shows which games need an update.",
+  "notes": "Home: the friend list no longer covers the boxes beside it.",
   "date": "2026-12-26",
-  "sig": "F/CJg6HYDsLn8n+jzTU8rHKDWc3aBH+hNGacRaOzraWnDt8sCD3+ZnvcLIKaQ73ahD8p+jbAkgz2LJ4pe9yQAA=="
+  "sig": "Ui2gzGxOKANrNAgeFUIrHJR56DjUr7GGyobqC/2xbQE3CsZPcO+WsCdFfFeT5KWJBFKTw90ZNIo/5DwvQR2oAQ=="
 }
