@@ -2,6 +2,14 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.29",
+      "date": "2026-12-28",
+      "notes": [
+        "BashBoshes War and other games: everyone in a room needs the same version now. With an old one you see Please update, and one press updates the game. Before, everyone could end up alone in the match.",
+        "Play time counts while you really play: after 15 minutes without a key, the mouse or a controller it stops, and it goes on when you play again. Offline play counts as before."
+      ]
+    },
+    {
       "version": "4.0.28",
       "date": "2026-12-26",
       "notes": [
@@ -407,5 +415,5 @@
       ]
     }
   ],
-  "sig": "TMVRF+PhFxTpCL3agByLPP99Yc2c/zordtQPH5MR99DL9WAtI2c3lwz/n3RlxUgS1eBNUOdLzHgy6kPfbgw5Aw=="
+  "sig": "vdHKP5n7ZnwUCjYpg+6CX7fG8R1qzNbTaa0N0QwfH/0XIzDOFyIT4lFZkMiKNogPas4u0DQjM+g9rkfTNqUADQ=="
 }
