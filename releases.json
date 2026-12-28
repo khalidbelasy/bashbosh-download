@@ -2,6 +2,13 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.30",
+      "date": "2026-12-28",
+      "notes": [
+        "Play time counts only while the game itself is in front: work in another program with the game left open does not count."
+      ]
+    },
+    {
       "version": "4.0.29",
       "date": "2026-12-28",
       "notes": [
@@ -415,5 +422,5 @@
       ]
     }
   ],
-  "sig": "vdHKP5n7ZnwUCjYpg+6CX7fG8R1qzNbTaa0N0QwfH/0XIzDOFyIT4lFZkMiKNogPas4u0DQjM+g9rkfTNqUADQ=="
+  "sig": "NRgekBZObQqpPzFGLIgpcR06zXxhmzy2M94uDnnm3nk4uBliQuq+g6apHyZEpLZsA0omjaGzKrD215ik2IgOBg=="
 }
