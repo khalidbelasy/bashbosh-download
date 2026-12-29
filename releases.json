@@ -2,6 +2,13 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.31",
+      "date": "2026-12-29",
+      "notes": [
+        "BashBoshes War 0.5.1: easy, medium and hard bots are now really different. Easy is easy, medium is in between, hard is as before. Press Update on the game: it is tiny, and everyone in a room needs it."
+      ]
+    },
+    {
       "version": "4.0.30",
       "date": "2026-12-28",
       "notes": [
@@ -422,5 +429,5 @@
       ]
     }
   ],
-  "sig": "NRgekBZObQqpPzFGLIgpcR06zXxhmzy2M94uDnnm3nk4uBliQuq+g6apHyZEpLZsA0omjaGzKrD215ik2IgOBg=="
+  "sig": "LbPi+7MXk2Cz8i78VH3TmJNa/bpo8fMUMGYxfPGXQiayUWx1Vup0A9hKuXuY6AU/iVooKo9t2AmBhmpDjcHwDQ=="
 }
