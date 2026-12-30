@@ -2,6 +2,13 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.32",
+      "date": "2026-12-30",
+      "notes": [
+        "BashBoshes War 0.5.4: new weapon models, new shot and reload sounds, a bigger and more real bazooka blast, better movement, and faces with real hair up close. The game now updates by itself when BashBosh starts (about 40 MB, once)."
+      ]
+    },
+    {
       "version": "4.0.31",
       "date": "2026-12-29",
       "notes": [
@@ -429,5 +436,5 @@
       ]
     }
   ],
-  "sig": "LbPi+7MXk2Cz8i78VH3TmJNa/bpo8fMUMGYxfPGXQiayUWx1Vup0A9hKuXuY6AU/iVooKo9t2AmBhmpDjcHwDQ=="
+  "sig": "H8SgEWQDr2WDdO6nydpXKB1gIDdjIDAZSlM4R7QTMZZqmS9ijo3YJe9pCn31zCLMxkG0IDe3TVXzydJ+32ZjAg=="
 }
