@@ -2,6 +2,14 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.33",
+      "date": "2026-12-31",
+      "notes": [
+        "Card numbers now compare everyone: the month's leader is 99, no points is 50, and everyone else is in between by their points.",
+        "New card levels: Silver 10, Gold 20, Diamond 25, Mythic 40 and, for the first time, PHAROUH at 200 points in a month."
+      ]
+    },
+    {
       "version": "4.0.32",
       "date": "2026-12-30",
       "notes": [
@@ -436,5 +444,5 @@
       ]
     }
   ],
-  "sig": "H8SgEWQDr2WDdO6nydpXKB1gIDdjIDAZSlM4R7QTMZZqmS9ijo3YJe9pCn31zCLMxkG0IDe3TVXzydJ+32ZjAg=="
+  "sig": "6B2AWbCAp6D69U6LKiks8e0/YwMygkquWRXm6+uXfucsYNkuSydm5cGmXU57uUVFiTZE7414Js7sUPZE+Q3wCQ=="
 }

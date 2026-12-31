@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "4.0.32",
-  "file": "bashbosh-4.0.32.bbup",
-  "size": 48332590,
-  "sha256": "cdb46983283153d0b9b6454316cd234e3e116dbe73bdd70db271daddb843ab4b",
+  "version": "4.0.33",
+  "file": "bashbosh-4.0.33.bbup",
+  "size": 48332342,
+  "sha256": "b6685745b220e6078fcc33f26d397eed8abdc90f2ab0bee6706e97954bbcfcb0",
   "shell": "45.5.0",
-  "notes": "",
-  "date": "2026-12-30",
-  "sig": "1H7HpNI5a088+0pYnWQYSeHbRqY4dszgusnpT+C+Zmf36s7te6rXaURvJ3KqF9MxptpXxmybF8PlEplAwVfnBw=="
+  "notes": "Card numbers now compare everyone: the month's leader is 99, no points is 50, and everyone else is in between by their points. | New card levels: Silver 10, Gold 20, Diamond 25, Mythic 40 and, for the first time, PHAROUH at 200 points in a month.",
+  "date": "2026-12-31",
+  "sig": "aSOPJ+pFD5ZBcUNFqTkwBahWSwV3LsE465kP8MavzRqqGcNvz9UTinRzixnmqFhVMpchq6pfEAalZVmrsduHAA=="
 }
