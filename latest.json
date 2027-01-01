@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "4.0.34",
-  "file": "bashbosh-4.0.34.bbup",
-  "size": 42870182,
-  "sha256": "98a2aadcd2af460b776453646630abd9c7629b7e942f9d5facd57252816f9c79",
+  "version": "4.0.33",
+  "file": "bashbosh-4.0.33.bbup",
+  "size": 48332342,
+  "sha256": "b6685745b220e6078fcc33f26d397eed8abdc90f2ab0bee6706e97954bbcfcb0",
   "shell": "45.5.0",
-  "notes": "BashBoshes War 2: a new map, the Japanese street, El-Hara by night, new people, hands and movement, six new guns, a mini map, and two new matches: Gun Game and Prop Hunt. Press Update on Home. It is a full download this time. | Ayman the Samurai joins BashBoshes War with his own voice and four jackets. He dances with a katana, and Bakr swings a chain. | Ziad now fries liver on his cart in El-Hara. Stand beside it to get your health back. | A bigger celebration for the BashBosh of the Week: the turning card, fireworks and gold ribbons. Press Celebrate on Home to see it again. | The whole BashBoshes War film opens when you sign in and stays on Home. | Team Rounds now gives points for every round your team wins.",
-  "date": "2027-01-01",
-  "sig": "u1HBWGaoNFOyz5/8htaKuD0cWemz3gHXeqDkUMq/TW4Zurc4NQTrjjYopApZsCWDtfLkRbTFSrGi4+FajwLdDw=="
+  "notes": "Card numbers now compare everyone: the month's leader is 99, no points is 50, and everyone else is in between by their points. | New card levels: Silver 10, Gold 20, Diamond 25, Mythic 40 and, for the first time, PHAROUH at 200 points in a month.",
+  "date": "2026-12-31",
+  "sig": "aSOPJ+pFD5ZBcUNFqTkwBahWSwV3LsE465kP8MavzRqqGcNvz9UTinRzixnmqFhVMpchq6pfEAalZVmrsduHAA=="
 }
