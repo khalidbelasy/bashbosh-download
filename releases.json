@@ -2,6 +2,22 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.38",
+      "date": "2027-01-01",
+      "notes": [
+        "BashBoshes War: a room you open inside the game shows in BashBosh as LAN or Online, and friends are invited from inside. Whoever finds the room comes straight into the running match.",
+        "Weapons cost money in every match. You start with enough for any weapon, a kill earns more, and what you bought is lost when you die.",
+        "Press W twice and hold to sprint. Press Ctrl while you sprint to slide.",
+        "New reloads, three gold portals, lanterns that break, the new logo, and new people around you every time you come home.",
+        "You no longer bump into things that are not there.",
+        "One account on two computers: BashBosh asks whether to switch here, and your picture comes with you.",
+        "The host picks the next map and match from inside: about 30 seconds after every match, nobody has to leave, and everybody can change character.",
+        "Bullets pass the glass in the Office and go through portals. The announcer says who came in. The logo in the menu is alive: it shines, gets shot, mends itself and burns.",
+        "New Disappear button: everybody sees you offline, and you still play, join and make rooms.",
+        "BashBosh starts with our own games only. Other games and their pictures appear when you install them yourself."
+      ]
+    },
+    {
       "version": "4.0.37",
       "date": "2027-01-01",
       "notes": [
@@ -474,5 +490,5 @@
       ]
     }
   ],
-  "sig": "m/MOVOm4fc1qmfnQeuLfYWPeKfZz3U+11WYAM/ZyVz8YRd2DJpxUI0Z2OtCgTYM29PYKZDZdZvRCuR6PKS4gAg=="
+  "sig": "cf2wALvvchrWAORRcDkKHnl/rci9ahCIMM/vBDsljAiMGJ9e2A2yXKhe6qBmOvUlEgMvzqjCxv8z/4uA8ZiTDg=="
 }
