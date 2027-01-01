@@ -2,6 +2,15 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.40",
+      "date": "2027-01-01",
+      "notes": [
+        "BashBoshes War: the Japanese street is rebuilt from our own pieces: new blossom trees, roofs, windows, mountains and posters.",
+        "The temple in the middle has a room upstairs. Jump to it from the shop's roof and go in.",
+        "Nobody gets stuck in a tree any more, and bullets stop at the branches."
+      ]
+    },
+    {
       "version": "4.0.38",
       "date": "2027-01-01",
       "notes": [
@@ -490,5 +499,5 @@
       ]
     }
   ],
-  "sig": "cf2wALvvchrWAORRcDkKHnl/rci9ahCIMM/vBDsljAiMGJ9e2A2yXKhe6qBmOvUlEgMvzqjCxv8z/4uA8ZiTDg=="
+  "sig": "ID1OpcqlKOSChfXRWt6guJWwG4jb31WYEe60tJ6BfcCs1QmQRzftVF6wXTa5eOSjPt/X6ObLyXTSUeaOXtUaCQ=="
 }

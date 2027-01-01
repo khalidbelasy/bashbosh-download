@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "4.0.38",
-  "file": "bashbosh-4.0.38.bbup",
-  "size": 46991775,
-  "sha256": "e8bc2ac08bf11156d302798a92c00c3b588f4b063d0c0835eb123e2e500995bd",
+  "version": "4.0.40",
+  "file": "bashbosh-4.0.40.bbup",
+  "size": 46992886,
+  "sha256": "99a94e2cc2c3d84823726dbc52cacc093e7f8e8a50428dde8cf76ca0dad74615",
   "shell": "45.5.0",
-  "notes": "BashBoshes War: rooms from inside the game, join a running match, money, sprint, slide and new reloads.",
+  "notes": "",
   "date": "2027-01-01",
-  "sig": "ioUHkfkwCQD4B6/tfWG33J6QulT20IwHq+F6UrEhxytHK8TVZ5cuGp10gQEG7+7p4RbmnW9omIbrVfbMZv+dAg=="
+  "sig": "E9IhDJYy3y79TpAfbY282qbgIoBNLzLz8ZGz4m5FUio6BbLeaKnim+NTFPirZFqMdiLWuqV2vnQ9263GEtd9BQ=="
 }
