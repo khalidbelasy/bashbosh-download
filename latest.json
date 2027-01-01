@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "version": "4.0.33",
-  "file": "bashbosh-4.0.33.bbup",
-  "size": 48332342,
-  "sha256": "b6685745b220e6078fcc33f26d397eed8abdc90f2ab0bee6706e97954bbcfcb0",
+  "version": "4.0.35",
+  "file": "bashbosh-4.0.35.bbup",
+  "size": 48365282,
+  "sha256": "b829e577d2f32cf122b4369f27b53d68a2dd3abd151838b3e62e3d743393a493",
   "shell": "45.5.0",
-  "notes": "Card numbers now compare everyone: the month's leader is 99, no points is 50, and everyone else is in between by their points. | New card levels: Silver 10, Gold 20, Diamond 25, Mythic 40 and, for the first time, PHAROUH at 200 points in a month.",
-  "date": "2026-12-31",
-  "sig": "aSOPJ+pFD5ZBcUNFqTkwBahWSwV3LsE465kP8MavzRqqGcNvz9UTinRzixnmqFhVMpchq6pfEAalZVmrsduHAA=="
+  "notes": "A bigger celebration for the BashBosh of the Week: the turning card, fireworks and gold ribbons. Press Celebrate on Home to see it again.",
+  "date": "2027-01-01",
+  "sig": "NP258Bs86kcJrJYzxEm9KUZBipld7DAHJsxd45Ze4IIi9ztSUwEKcMvGGZezInigu9ehzXlyjISV0fxIt9EtDQ=="
 }

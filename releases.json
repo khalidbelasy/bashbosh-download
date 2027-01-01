@@ -2,6 +2,13 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.35",
+      "date": "2027-01-01",
+      "notes": [
+        "A bigger celebration for the BashBosh of the Week: the turning card, fireworks and gold ribbons. Press Celebrate on Home to see it again."
+      ]
+    },
+    {
       "version": "4.0.33",
       "date": "2026-12-31",
       "notes": [
@@ -444,5 +451,5 @@
       ]
     }
   ],
-  "sig": "6B2AWbCAp6D69U6LKiks8e0/YwMygkquWRXm6+uXfucsYNkuSydm5cGmXU57uUVFiTZE7414Js7sUPZE+Q3wCQ=="
+  "sig": "t185KQYPNIrpxCNMfxRPH1KON9eCq/6rRBw1wuzG5YwghEMaa/3jUt2V9tHLWd+s6jXZ/iyxA0YL9z3g3OC9DQ=="
 }
