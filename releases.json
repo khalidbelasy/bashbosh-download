@@ -2,6 +2,14 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.41",
+      "date": "2027-01-01",
+      "notes": [
+        "BashBoshes War: look through a portal and see yourself, your gun and the other portal.",
+        "On the Japanese street the big jar beside the bicycle and the boxes on the trolley break now."
+      ]
+    },
+    {
       "version": "4.0.40",
       "date": "2027-01-01",
       "notes": [
@@ -499,5 +507,5 @@
       ]
     }
   ],
-  "sig": "ID1OpcqlKOSChfXRWt6guJWwG4jb31WYEe60tJ6BfcCs1QmQRzftVF6wXTa5eOSjPt/X6ObLyXTSUeaOXtUaCQ=="
+  "sig": "MNGtHywx+mApGLDZ8EPO6xhI3A3ype59hWUU5Cc5/gR071ZS5m7X9dZy+4p5P7SsizzqI3bFwXfi1i593+jBCQ=="
 }
