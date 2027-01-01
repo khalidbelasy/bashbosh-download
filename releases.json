@@ -2,6 +2,17 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.37",
+      "date": "2027-01-01",
+      "notes": [
+        "BashBoshes War: in every map you can now stand on roofs, awnings and ledges. Nothing is there only to look at.",
+        "More things break: Japanese pots, plants, crates and baskets. A cooling unit smokes when it is hit.",
+        "One start place on the Japanese street no longer stands inside a tree.",
+        "A download that breaks off goes on by itself after a few minutes.",
+        "Player cards follow the points of the month: every month starts from Colour again."
+      ]
+    },
+    {
       "version": "4.0.36",
       "date": "2027-01-01",
       "notes": [
@@ -463,5 +474,5 @@
       ]
     }
   ],
-  "sig": "/zI87cXhdRYoiuWdGbXMRF0J3q5dV0h5mDIEf3lGX7dmZtFqA+HFQdY/XyOlR3emtb+MTBiNS2GW/7wDY9xWBA=="
+  "sig": "m/MOVOm4fc1qmfnQeuLfYWPeKfZz3U+11WYAM/ZyVz8YRd2DJpxUI0Z2OtCgTYM29PYKZDZdZvRCuR6PKS4gAg=="
 }
