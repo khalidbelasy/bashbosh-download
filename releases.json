@@ -2,6 +2,18 @@
   "v": 1,
   "list": [
     {
+      "version": "4.0.36",
+      "date": "2027-01-01",
+      "notes": [
+        "BashBoshes War 2: a new map, the Japanese street, El-Hara by night, new people, hands and movement, six new guns, a mini map, and two new matches: Gun Game and Prop Hunt. The game updates by itself.",
+        "A new announcer calls the match, and the winner dances at the end: alone, or the whole winning team.",
+        "Ayman the Samurai joins BashBoshes War with his own voice and four jackets. He dances with a katana, and Bakr swings a chain.",
+        "Ziad now fries liver on his cart in El-Hara. Stand beside it to get your health back.",
+        "The whole BashBoshes War film opens when you sign in, and the new trailer comes right after it. Both stay on Home.",
+        "Team Rounds now gives points for every round your team wins."
+      ]
+    },
+    {
       "version": "4.0.35",
       "date": "2027-01-01",
       "notes": [
@@ -451,5 +463,5 @@
       ]
     }
   ],
-  "sig": "t185KQYPNIrpxCNMfxRPH1KON9eCq/6rRBw1wuzG5YwghEMaa/3jUt2V9tHLWd+s6jXZ/iyxA0YL9z3g3OC9DQ=="
+  "sig": "/zI87cXhdRYoiuWdGbXMRF0J3q5dV0h5mDIEf3lGX7dmZtFqA+HFQdY/XyOlR3emtb+MTBiNS2GW/7wDY9xWBA=="
 }
